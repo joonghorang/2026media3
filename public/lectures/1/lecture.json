@@ -1,15 +1,16 @@
 [
   {
-    "title": "",
-    "caption": "",
-    "imageURL": "1.jpeg",
-    "bgImageURL": "1.jpeg",
+    "title": "2026 Media3",
+    "caption": "자신만의 세계관 만들기(How to build your own world)",
+    "imageURL": "",
+    "bgImageURL": "",
     "link": null
   },
   {
-    "title": "주요 개념",
-    "caption": "핵심 원리를 이해하는 것이 중요합니다.",
-    "imageURL": null,
+    "title": "과제 및 평가 출결",
+    "caption": "출석 10%, 태도 10%, 
+    과제는 없으며 해당 수업내의 작은 미션을 통과하는 것으로 매주 상시 평가(40%)
+    기말프로젝트 (40%)","imageURL": null,
     "link": null
   },
   {

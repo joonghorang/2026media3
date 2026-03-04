@@ -31,7 +31,19 @@ export function getStaticPaths() {
   return lectureFolders.map(folder => {
     const jsonPath = path.join(lecturesDir, folder.name, 'lecture.json');
     const raw = fs.readFileSync(jsonPath, 'utf-8');
-    const slides: Slide[] = JSON.parse(raw);
+    // JSON 문자열 값 내의 실제 줄바꿈을 \n 이스케이프로 변환
+    let sanitized = '';
+    let inString = false;
+    let escaped = false;
+    for (const ch of raw) {
+      if (escaped) { sanitized += ch; escaped = false; continue; }
+      if (ch === '\\' && inString) { sanitized += ch; escaped = true; continue; }
+      if (ch === '"') { inString = !inString; sanitized += ch; continue; }
+      if (ch === '\n' && inString) { sanitized += '\\n'; continue; }
+      if (ch === '\r' && inString) { continue; }
+      sanitized += ch;
+    }
+    const slides: Slide[] = JSON.parse(sanitized);
 
     return {
       params: { id: folder.name },
