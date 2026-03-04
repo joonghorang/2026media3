@@ -3,6 +3,7 @@ interface Slide {
   title: string;
   caption: string | null;
   imageURL: string | null;
+  bgImageURL: string | null;
   link: string | null;
 }
 
@@ -17,8 +18,11 @@ const { slides, lectureId } = Astro.props;
 <div class="slideshow" data-total={slides.length}>
   {slides.map((slide, index) => (
     <section
-      class:list={['slide', { active: index === 0 }]}
+      class:list={['slide', { active: index === 0, 'has-bg': !!slide.bgImageURL }]}
       data-index={index}
+      style={slide.bgImageURL
+        ? `background-image: url('${slide.bgImageURL.startsWith('http') ? slide.bgImageURL : `/lectures/${lectureId}/${slide.bgImageURL}`}')`
+        : undefined}
     >
       <div class="slide-content">
         {slide.link ? (
@@ -115,6 +119,9 @@ const { slides, lectureId } = Astro.props;
     flex-direction: column;
     padding: 2rem;
     color: #fff;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
   }
 
   .slide.active {

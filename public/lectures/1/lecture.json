@@ -1,8 +1,9 @@
 [
   {
-    "title": "강의 1: 소개",
-    "caption": "이 강의에서는 기본 개념을 소개합니다.",
-    "imageURL": null,
+    "title": "",
+    "caption": "",
+    "imageURL": "1.jpeg",
+    "bgImageURL": "1.jpeg",
     "link": null
   },
   {
