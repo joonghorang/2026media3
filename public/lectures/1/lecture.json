@@ -1,0 +1,26 @@
+[
+  {
+    "title": "강의 1: 소개",
+    "caption": "이 강의에서는 기본 개념을 소개합니다.",
+    "imageURL": null,
+    "link": null
+  },
+  {
+    "title": "주요 개념",
+    "caption": "핵심 원리를 이해하는 것이 중요합니다.",
+    "imageURL": null,
+    "link": null
+  },
+  {
+    "title": "참고 자료",
+    "caption": null,
+    "imageURL": null,
+    "link": "https://developer.mozilla.org"
+  },
+  {
+    "title": "마무리",
+    "caption": "다음 강의에서 이어서 진행하겠습니다.",
+    "imageURL": null,
+    "link": null
+  }
+]

@@ -1,0 +1,47 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import LectureLayout from '../../layouts/LectureLayout.astro';
+import Slideshow from '../../components/Slideshow.astro';
+
+interface Slide {
+  title: string;
+  caption: string | null;
+  imageURL: string | null;
+  link: string | null;
+}
+
+export function getStaticPaths() {
+  const lecturesDir = path.resolve(process.cwd(), 'public', 'lectures');
+
+  if (!fs.existsSync(lecturesDir)) {
+    return [];
+  }
+
+  const entries = fs.readdirSync(lecturesDir, { withFileTypes: true });
+
+  const lectureFolders = entries
+    .filter(entry => entry.isDirectory() && /^\d+$/.test(entry.name))
+    .filter(entry => {
+      const jsonPath = path.join(lecturesDir, entry.name, 'lecture.json');
+      return fs.existsSync(jsonPath);
+    });
+
+  return lectureFolders.map(folder => {
+    const jsonPath = path.join(lecturesDir, folder.name, 'lecture.json');
+    const raw = fs.readFileSync(jsonPath, 'utf-8');
+    const slides: Slide[] = JSON.parse(raw);
+
+    return {
+      params: { id: folder.name },
+      props: { slides, lectureId: folder.name },
+    };
+  });
+}
+
+const { slides, lectureId } = Astro.props;
+---
+
+<LectureLayout title={`Lecture ${lectureId}`}>
+  <Slideshow slides={slides} lectureId={lectureId} />
+</LectureLayout>
