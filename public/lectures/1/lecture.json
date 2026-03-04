@@ -8,20 +8,61 @@
   },
   {
     "title": "과제 및 평가 출결",
-    "caption": "출석 10%, 태도 10%, 
+    "caption": "출석 10%, 
+    태도 10%, 
     과제는 없으며 해당 수업내의 작은 미션을 통과하는 것으로 매주 상시 평가(40%)
-    기말프로젝트 (40%)","imageURL": null,
+    기말프로젝트 (40%)","imageURL": null,"link": null
+  },
+  {
+    "title": "강의 컨셉",
+    "caption": "절반은 손과 발로, 절반은 디지털과 AI로",
+    "imageURL": null,
     "link": null
   },
   {
-    "title": "참고 자료",
-    "caption": null,
-    "imageURL": null,
-    "link": "https://developer.mozilla.org"
+    "title": "강의 구성",
+    "caption": "전반부는 세계관 구축을 위한 공통 학습 및 자료조사, 드로잉 도구 탐색
+    후반부는 해당 자료와 드로잉 도구, 자신이 만들고자하는 최종 포맷으로 개별 작업 ","imageURL": null,"link": null
   },
   {
-    "title": "마무리",
-    "caption": "다음 강의에서 이어서 진행하겠습니다.",
+    "title": "AI의 급속한 발전",
+    "caption": "어떻게? 보다는 왜?",
+    "imageURL": null,
+    "link": null
+  },
+  {
+    "title": "",
+    "caption": "코어 이미지가 중요하고, 그것이 독창적이어야만 앞으로는 살아남을 수 있다. 
+    해당 이미지로의 변주나 완성도 있는 변환은 너무 쉬워지는 시대(미드저니 이미지 변환 작업 스크린샷 첨부)","imageURL": null,
+    "link": null
+  },
+  {
+    "title": "",
+    "caption": "하지만 아무리 독창적일지라도 세계와 소통할 수 없이 자기만 좋은 것은 결국은 살아남을 수 없다.
+    당신이 어떤 생각을 하든 타인의 시선이 당신의 세계관을 완성시킨다.(더 베어?)","imageURL": null,
+    "link": null
+  },
+  {
+    "title": "",
+    "caption": "",
+    "imageURL": null,
+    "link": null
+  },
+  {
+    "title": "",
+    "caption": "",
+    "imageURL": null,
+    "link": null
+  },
+  {
+    "title": "",
+    "caption": "",
+    "imageURL": null,
+    "link": null
+  },
+  {
+    "title": "",
+    "caption": "",
     "imageURL": null,
     "link": null
   }
