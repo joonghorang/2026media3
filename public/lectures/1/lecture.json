@@ -33,30 +33,46 @@
   {
     "title": "",
     "caption": "코어 이미지가 중요하고, 그것이 독창적이어야만 앞으로는 살아남을 수 있다. 
-    해당 이미지로의 변주나 완성도 있는 변환은 너무 쉬워지는 시대(미드저니 이미지 변환 작업 스크린샷 첨부)","imageURL": null,
-    "link": null
+    해당 이미지로의 변주나 완성도 있는 변환은 너무 쉬워지는 시대(미드저니 이미지 변환 작업 스크린샷 첨부)","imageURL": null,"link": null
   },
   {
     "title": "",
     "caption": "하지만 아무리 독창적일지라도 세계와 소통할 수 없이 자기만 좋은 것은 결국은 살아남을 수 없다.
-    당신이 어떤 생각을 하든 타인의 시선이 당신의 세계관을 완성시킨다.(더 베어?)","imageURL": null,
-    "link": null
+    당신이 어떤 생각을 하든 타인의 시선이 당신의 세계관을 완성시킨다.(더 베어?)","imageURL": null,"link": null
   },
   {
-    "title": "",
+    "title": "왜 손으로 드로잉을 해야하나?",
+    "caption": "생성형 AI가 잘하는 것 -> 뭔가 복잡하고, 정교하고, 사실적이고, 이미 유명한 스타일
+    생성형 AI가 못하는 것 -> 우연히 그려진 특이한 선, 단순하지만 깊이있는 선, 물리적인 질감의 느낌, 개성이 강한 지엽적이고 다양한 스타일(예를 들면 정선 처럼 수묵화는 잘 못함)","imageURL": null,"link": null
+  },
+  {
+    "title": "김그룬 인터뷰",
     "caption": "",
     "imageURL": null,
-    "link": null
+    "link": "https://youtu.be/N3bDGKe0cJk?si=0Oqq3viGIhkC0qJR"
   },
   {
-    "title": "",
+    "title": "바이브코딩 원칙",
     "caption": "",
     "imageURL": null,
+    "link": "https://www.youtube.com/watch?v=6Z6Le3Xwqdg"
+  },
+  {
+    "title": "수업 스타일",
+    "caption": "수업 자료는 최소한으로(정적 자료에 의존 X) 실습 위주의 수업(항상 배우는 자세가 더 중요)
+    왜? 이렇게 빨리 변하는 세계선에선 특정 지식을 학습하는건 의미가 없다. (어차피 6개월 뒤면 바뀐다 그리고 아마도 점점 더 빨라...)","imageURL": null,
     "link": null
   },
   {
-    "title": "",
-    "caption": "",
+    "title": "수업 목표",
+    "caption": "자신이 누구인지, 어떤 사람인지, 그리고 그것이 나를 둘러싼 세계와 어떻게 접점을 가질 수 있는지를 어렴풋이 알게되는 것.",
+    "imageURL": "",
+    "bgImageURL": "",
+    "link": null
+  },
+  {
+    "title": "뭐가 되었든 완성도는 없을 것입니다.",
+    "caption": "대신 고유해야합니다. 혹은 그럴 가능성이라도 보여주셔야 합니다.",
     "imageURL": null,
     "link": null
   },
